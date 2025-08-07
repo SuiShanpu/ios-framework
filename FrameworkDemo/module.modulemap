@@ -1,0 +1,24 @@
+//
+//  module.modulemap
+//  FrameworkDemo
+//
+//  Created by rondle on 2025-08-07.
+//
+
+//module <#ModuleName#> {
+//    header "<#Header#>.h"
+//
+//    export *
+//}
+
+
+// 这个名称必须与项目名称一致
+framework module FrameworkDemo {
+    // 这个名称文件必须存在(空的即可)，必须与XCode 中配置项 Generated Header Name 一致
+    umbrella header "FrameworkDemo.h"
+
+    export *
+    module * { export * }
+}
+
+// 下面这个，只有 Install Generated Header 配置为 YES 时，才会生成。
